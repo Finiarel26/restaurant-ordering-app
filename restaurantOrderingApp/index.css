@@ -1,0 +1,169 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Smythe';
+} 
+
+.hidden{
+    display: none;
+}
+
+header {
+    color: white;
+    background-image: url('https://images.unsplash.com/photo-1616645500344-209060c84970?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D');
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+}
+
+header h1{
+    font-size: 36px;
+    font-weight: lighter;
+    margin-bottom: 4px;
+}
+
+header h3{
+    margin-top: 0;
+    font-weight: lighter;
+}
+
+.menu-item-display{
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.menu-item-display h2{
+    font-weight: normal;
+    margin-bottom: 4px;
+}
+
+.menu-item-display h3{
+    font-weight: normal;
+    margin: 8px 0 0 0;
+}
+
+.menu-item-display p{
+    color: #8B8B8B;
+    font-size: 12px;
+    margin: 0;
+}
+
+.item-emoji{
+    font-size: 64px;
+    opacity: 0.75;
+}
+
+.add-item-btn{
+    padding: 0 0 2px 0;
+    width: 50px;
+    height: 50px;
+    border: 1px solid #DEDEDE;
+    border-radius: 50%;
+    background: white;
+    margin-left: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: lighter;
+    cursor: pointer;
+}
+
+hr {
+    width: 85%;
+}
+
+.order-heading{
+    text-align: center;
+}
+
+.order-summary hr{
+    border: none;
+    height: 2px;
+    background-color: black;
+}
+
+.order-line{
+    padding: 0 40px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.order-line h2, .order-line h3{
+    font-weight: normal;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.order-line p{
+    font-family: 'Inter';
+    font-size: 12px;
+    color: #DEDEDE;
+    margin: 0;
+    cursor: pointer;
+}
+
+.price{
+    margin: 0 0 0 auto;
+}
+
+.payment-modal{
+    position: fixed;
+    inset: 0;
+    height: 320px;
+    background: white;
+    box-shadow: 0px 4px 100px #00000040;
+    width: 85%;
+    display: none;
+    margin: auto;
+    font-family: 'Inter';
+}
+
+.payment-modal h2{
+    font-size: 20px;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.complete-order-btn,
+.payment-form input,
+.payment-form button{
+    width: 85%;
+    height: 40px;
+    display: block;
+    font-family: Inter;
+    border-radius: 4px;
+}
+
+.complete-order-btn,
+.payment-form button{
+    border: none;
+    background: #16DB99;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 32px auto;
+}
+
+.payment-form input{
+    display: block;
+    width: 85%;
+    margin: 12px auto 0 auto;
+    padding: 0 16px;
+    border: 1px solid #DEDEDE;
+    box-sizing: border-box;
+}
+
+.thanks-message{
+    width: 85%;
+    margin: 24px auto 160px auto;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    background: #ECFDF5;
+    color: #065F46;
+    text-align: center;
+}

@@ -1,0 +1,31 @@
+<html>
+    <head>
+       <link rel="stylesheet" href="index.css">
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Smythe&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <h1>Jimmy's Diner</h1>
+            <h3>The best burgers and pizzas in town.</h3>
+        </header>
+        
+        <section class="menu-display" id="menu-display"></section>
+        
+        <section class="order-summary" id="order-summary"></section>
+        
+        <div class="payment-modal" id="payment-modal">
+            <h2>Enter card details</h2>
+            <form class="payment-form" id="payment-form">
+                <input type="text" name="name" placeholder="Enter your name" required>
+                <input type="number" name="name" placeholder="Enter card number" required>
+                <input type="number" name="name" placeholder="Enter CVV" required>
+                <button type="submit">Pay</button>
+            </form>
+        </div>
+        
+	<script src="index.js" type="module"></script>
+    </body>
+</html>
+
