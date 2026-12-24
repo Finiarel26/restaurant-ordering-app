@@ -32,7 +32,7 @@ paymentForm.addEventListener('submit', function(e){
         paymentModal.style.display = 'none'
         orderSummary.innerHTML = `
         <div class="thanks-message">
-            <h2>Thanks ${name}! Your order is on its way!</h2>
+            <h2>Thanks ${name}, your order is on its way!</h2>
         </div>`
 })
 
